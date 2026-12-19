@@ -132,12 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     preview.appendChild(previewFrame);
 
-    const number = document.createElement("span");
-    number.className = "preview-number";
-    number.textContent = String(index + 1).padStart(2, "0");
-
-    preview.appendChild(number);
-
+    
     const info = document.createElement("div");
     info.className = "project-card-info";
 
