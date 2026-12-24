@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "open-project";
-    button.textContent = "Open Full Screen";
+    button.textContent = "OPEN FULL SCREEN";
 
     button.addEventListener("click", () => openProject(project));
     preview.addEventListener("click", () => openProject(project));
